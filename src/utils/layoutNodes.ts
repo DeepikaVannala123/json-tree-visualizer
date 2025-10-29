@@ -1,11 +1,5 @@
 import {type Node, type Edge } from 'reactflow';
 
-interface TreeNode {
-  id: string;
-  children: TreeNode[];
-  width: number;
-  height: number;
-}
 
 export function layoutNodes(nodes: Node[], edges: Edge[]): Node[] {
   const nodeMap = new Map<string, Node>();
